@@ -1,4 +1,4 @@
-# Sample python script where command takes a long time to run and we want to kill the command after we receive something specific in output or after we reach a timeout value
+Sample python script where command takes a long time to run and we want to kill the command after we receive something specific in output or after we reach a timeout value
 ```    
     timeout_s = 8  # how many seconds to wait
     try:
